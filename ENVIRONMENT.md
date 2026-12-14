@@ -29,3 +29,4 @@
 | 2026-12-14 | 노트북 | WSL `git config --global` user.name=Mikey-den, user.email, init.defaultBranch=main | 커밋에 필요. 모든 프로젝트를 GitHub Mikey-den 계정에 올림 | `git config --global --unset <키>` |
 | 2026-12-14 | 노트북 | Windows `git config --global` user.name/email을 예전 계정 → Mikey-den으로 변경 | WSL과 같은 계정으로 통일 | Windows에서 `git config --global user.name/user.email`을 예전 값으로 다시 설정 |
 | 2026-12-14 | 노트북 | WSL `credential.helper`를 Windows Git Credential Manager로 지정 | WSL에서 https push 시 브라우저 로그인 사용 | `git config --global --unset credential.helper` |
+| 2026-12-14 | 노트북 | WSL 전체 백업 `wsl --export Ubuntu ... --format tar.gz` (1.1GB, Windows 사용자 폴더 `wsl-backup\ubuntu-clean-20261214.tar.gz`) | 깨끗한 환경 스냅샷. 환경이 꼬이면 이 상태로 복구 | 복구: `wsl --unregister Ubuntu` 후 `wsl --import Ubuntu <설치 폴더> <백업 파일>` (백업 이후 파일은 사라지니 먼저 push) |
