@@ -1,0 +1,59 @@
+# ===== 비밀 정보 (절대 커밋 금지) =====
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.claude/settings.local.json
+
+# ===== 개인 점검 결과 (호스트 이름, 이메일 등 포함) =====
+env_report*.txt
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# ===== C++ / CMake =====
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+*.o
+*.a
+*.so
+compile_commands.json
+
+# ===== ROS 2 (colcon) =====
+install/
+log/
+
+# ===== 대용량: 데이터셋, 모델, 녹화 =====
+# 원본은 올리지 말고 생성 스크립트나 다운로드 방법을 README에 남긴다
+data/
+datasets/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.plan
+*.trt
+*.safetensors
+*.mcap
+*.db3
+
+# ===== 과제 스크립트가 만든 임시 출력 =====
+*.log
+tmp/
+
+# ===== 에디터 / OS =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Windows에서 WSL로 파일을 복사하면 생기는 부속 파일
+*:Zone.Identifier
